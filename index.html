@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Portfolio | Professional Profile</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container nav-content">
+        <a href="#home" class="logo">PORTO<span>FOLIO.</span></a>
+        <nav id="navMenu">
+          <a href="#home">Home</a><a href="#about">About</a
+          ><a href="#skills">Skills</a> <a href="#experience">Experience</a
+          ><a href="#research">Research</a><a href="#contact">Contact</a>
+        </nav>
+        <a href="#contact" class="nav-button"
+          >Let's Talk <i class="fas fa-arrow-right"></i
+        ></a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </header>
+
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <span class="welcome">WELCOME TO MY PORTFOLIO</span>
+          <h1>Hello, I'm<br /><span>M Adrian Saputra</span></h1>
+          <h2>Mahasiswa | Teknik Informatika | Learning UI/UX</h2>
+          <p>
+            Saya adalah Mahasiswa yang memiliki
+            ketertarikan pada Programing Enginering dan Os (Sistem Operasi),
+            Design Grafi, dan Artificial Intelligence.
+          </p>
+          <div class="hero-buttons">
+            <a href="#about" class="btn-primary"
+              >Explore My Profile <i class="fas fa-arrow-right"></i
+            ></a>
+            <a href="#contact" class="btn-outline">Contact Me</a>
+          </div>
+          <div class="social-links">
+            <a href="#" aria-label="LinkedIn"
+              ><i class="fab fa-linkedin-in"></i
+            ></a>
+            <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="#" aria-label="Google Scholar"
+              ><i class="fas fa-graduation-cap"></i
+            ></a>
+            <a href="#" aria-label="Instagram"
+              ><i class="fab fa-instagram"></i
+            ></a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <div class="image-bg"></div>
+          <img
+            src="assets/images/image.png"
+            alt="Foto profil"
+            onerror="
+              this.style.display = 'none';
+              this.nextElementSibling.style.display = 'grid';
+            "
+          />
+          <div class="photo-placeholder">
+            <i class="fas fa-user"></i><span><img src="assets/images/image.png" alt=""></span>
+          </div>
+          <div class="floating-card">
+            <i class="fas fa-graduation-cap"></i>
+            <div>
+              <strong>Student & Research</strong
+              ><small>Universitas Teknologi Mataram</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section-heading">
+          <span>ABOUT ME</span>
+          <h2>Discover My <strong>Profile</strong></h2>
+          <p>
+            Mengenal lebih dekat profil, perjalanan, dan bidang keahlian saya.
+          </p>
+        </div>
+        <div class="about-grid">
+          <div class="about-info">
+            <h3>Belajar dalam bidang Programing dan Os.</h3>
+            <p>
+              Saya memiliki ketertarikan dalam Programing,
+              penelitian Teknologi, Logic System, dan inovasi teknologi. Fokus saya adalah
+              belajar dalam basis teknologi untuk memecahkan berbagai
+              masalah dan tantangan di era digital dan era Artificial Intelligence.
+            </p>
+            <p>
+              Melalui kegiatan akademik dan pembelajaran, saya terus mengembangkan
+              kompetensi dalam bidang Programing, System Operation, dan
+              Artificial Intelligence.
+            </p>
+            <a href="#" class="btn-primary"
+              >Download CV <i class="fas fa-download"></i
+            ></a>
+          </div>
+          <div class="about-details">
+            <div class="detail-item">
+              <i class="fas fa-user"></i>
+              <div><small>Nama Lengkap</small><strong>Muhammad Adrian Saputra</strong></div>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-briefcase"></i>
+              <div>
+                <small>Profesi</small><strong>Belajar dalam jenjang S1</strong>
+              </div>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-graduation-cap"></i>
+              <div>
+                <small>Pendidikan</small><strong>Mahasiswa S1 Teknik Informatika</strong>
+              </div>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div><small>Lokasi</small><strong>Indonesia</strong></div>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-envelope"></i>
+              <div><small>Email</small><strong>AdrianSaputra@gmail.com</strong></div>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-globe"></i>
+              <div>
+                <small>Website</small><strong>www.yourwebsite.com</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills" id="skills">
+      <div class="container">
+        <div class="section-heading">
+          <span>MY EXPERTISE</span>
+          <h2>Skills <strong>& Focus</strong></h2>
+          <p>Kemampuan teknis dan area yang sedang saya kembangkan di perkuliahan.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <i class="fas fa-brain"></i>
+            <h3>Web Development</h3>
+            <p>Membangun halaman dan aplikasi web responsif menggunakan HTML, CSS, JavaScript, serta PHP/WordPress dasar.</p>
+          </article>
+          <article class="skill-card">
+            <i class="fas fa-eye"></i>
+            <h3>Programming & Problem Solving</h3>
+            <p>
+              Menulis kode terstruktur, logika algoritma, dan struktur data dasar menggunakan bahasa pemrograman seperti Python.
+            </p>
+          </article>
+          <article class="skill-card">
+            <i class="fas fa-chart-line"></i>
+            <h3>Technical Exploration & Teamwork</h3>
+            <p>Berkolaborasi dalam tugas/proyek tim kampus, dokumentasi sederhana, serta eksplorasi teknologi baru..</p>
+          </article>
+          <article class="skill-card">
+            <i class="fas fa-code"></i>
+            <h3>Version Control & Dev Tools</h3>
+            <p>
+              Menggunakan Git/GitHub, code editor, serta local server untuk mengelola proyek dan eksperimen kode.
+            </p>
+          </article>
+          <article class="skill-card">
+            <i class="fas fa-book-open"></i>
+            <h3>Database Fundamentals</h3>
+            <p>
+              Merancang skema basis data relasional (ERD) dan menulis kueri dasar SQL/MySQL untuk pengelolaan data.
+            </p>
+          </article>
+          <article class="skill-card">
+            <i class="fas fa-chalkboard-teacher"></i>
+            <h3>UI Layouting & Design Tools</h3>
+            <p>Menyusun tata letak antarmuka web, aset grafis, dan presentasi visual yang rapi dan komunikatif.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section experience" id="experience">
+      <div class="container">
+        <div class="section-heading">
+          <span>MY JOURNEY</span>
+          <h2>Education & <strong>Experience</strong></h2>
+          <p>Perjalanan pendidikan dan pengalaman profesional.</p>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <span class="timeline-date">2019 - 2022</span>
+            <h3>Pendidikan Smp</h3>
+            <h4>Smp Negri 3 Lingsar </h4>
+            <p>
+              Studi Dasar dalam bidang pendidikan umum
+            </p>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-date">2023-2025</span>
+            <h3>Pendidikan Smk (Desain Komunikasi Visual)</h3>
+            <h4>SMK Negri 2 Lingsar</h4>
+            <p>
+              belajar dalam desain seperti tata letak, tipografi, elemen elemen desain, dll.
+            </p>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-date">2026</span>
+            <h3>Mahasiswa Teknik Informatika S1</h3>
+            <h4>Universitas Teknologi Mataram</h4>
+            <p>
+              Pendidikan s1 dalam bidang teknik informatika, belajar Sistem operasi, Intraksi Komputer dan Manusia, dll.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section research" id="research">
+      <div class="container">
+        <div class="section-heading">
+          <span>MY STUDY</span>
+          <h2>UI/UX & <strong>Frontend Engineering</strong></h2>
+          <p>
+            Merancang antarmuka yang rapi, aksesibel, dan menerjemahkannya ke kode (HTML/CSS/JS atau framework modern).
+          </p>
+        </div>
+        <div class="research-grid">
+          <article class="research-card">
+            <div class="research-icon"><i class="fas fa-robot"></i></div>
+            <span>WEB INTERFACE</span>
+            <h3>Responsive Web & Landing Page</h3>
+            <p>
+              Membangun halaman web multi-halaman dan landing page yang responsif
+              menggunakan HTML, CSS, dan JavaScript dengan navigasi serta tata letak yang terstruktur.
+            </p>
+            <a href="#">View Project <i class="fas fa-arrow-right"></i></a>
+          </article>
+          <article class="research-card">
+            <div class="research-icon"><i class="fas fa-image"></i></div>
+            <span>INTERACTIVE WEB</span>
+            <h3>Interactive Web Mini-Apps:</h3>
+            <p>
+              Mengembangkan aplikasi mini berbasis web interaktif seperti 
+              pemutar musik, halaman ucapan dinamis, atau tools sederhana dengan manipulasi DOM dan integrasi aset audio/visual.
+            </p>
+            <a href="#">View Project <i class="fas fa-arrow-right"></i></a>
+          </article>
+          <article class="research-card">
+            <div class="research-icon"><i class="fas fa-database"></i></div>
+            <span>E-COMMERCE UI</span>
+            <h3>Algorithms & Data Structures Practice</h3>
+            <p>
+              Menerapkan konsep struktur data dan logika 
+              pemrograman (seperti tree, list, dan pengelolaan direktori/katalog) ke dalam studi kasus nyata.
+            </p>
+            <a href="#">View Project <i class="fas fa-arrow-right"></i></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <span>GET IN TOUCH</span>
+          <h2>Let's Studying Together</h2>
+          <p>
+            Terbuka untuk belajar bersama, kerja sama kelompok, Diskusi pengembangan teknlogi, dan pengembangan Os.
+          </p>
+          <a href="mailto:email@example.com" class="btn-primary"
+            >Contact Me <i class="fas fa-paper-plane"></i
+          ></a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container footer-content">
+        <a href="#home" class="logo">PORTO<span>FOLIO.</span></a>
+        <p>© 2026 Personal Portfolio. All Rights Reserved.</p>
+        <div class="footer-social">
+          <a href="#"><i class="fab fa-linkedin-in"></i></a
+          ><a href="#"><i class="fab fa-github"></i></a
+          ><a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+    </footer>
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>
